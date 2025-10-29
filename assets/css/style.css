@@ -284,7 +284,7 @@ h6,
     position: relative;
     z-index: 1;
     opacity: 1;
-    background: url("/assets/images/service-bg.png") no-repeat center center;
+    background: url("../images/service-bg.png") no-repeat center center;
     background-size: cover;
     background-position: center;
     filter: grayscale(1);
