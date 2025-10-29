@@ -1,5 +1,14 @@
 /* You can add global styles to this file, and also import other style files */
-@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Nunito+Sans:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Nunito+Sans:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+
+/* Bold (700) */
+@font-face {
+    font-family: 'Athelas';
+    src: url('../fonts/athelas-bold/Athelas Bold.ttf') format('truetype');
+    font-weight: 700;
+    font-style: normal;
+    font-display: swap;
+}
 
 :root {
     /* **********COLORS********** */
@@ -12,7 +21,7 @@
     /* **********COLORS********** */
 
     /* **********FONTS********** */
-    --font-primary: 'Lato', sans-serif;
+    --font-primary: 'Athelas', sans-serif;
     --font-secondary: 'Nunito Sans', sans-serif;
     /* **********FONTS********** */
 
@@ -80,19 +89,44 @@ h6,
 /* hero section */
 .bg__image {
     position: relative;
+    min-height: calc(100svh - 86px);
+    display: flex;
+    align-items: center;
+}
+
+.bg__image .img__section__left {
+content: "";
+    position: absolute;
+    top: 0;
+    left: 0;
+    bottom: 0;
+    width: 50%;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+    background-image: url("../images/shape.png");
+
+    /* Animation setup */
+    /* opacity: 0;
+    transform: translateX(-20%);
+    animation: slideInLeft 1s ease-out forwards; */
 }
 
 .bg__image .img__section {
     content: "";
     position: absolute;
-    inset: 0;
+    /* inset: 0; */
+    top: 0;
+    right: 0;
+    bottom: 0;
+    width: 80%;
     background-size: cover;
     background-position: center;
-    z-index: -1;
+    z-index: -2;
 }
 
 .bg__image .img__section.bg__1 {
-    background-image: url("../images/hero.png");
+    background-image: url("../images/bg_1.png");
 }
 
 /* hero section */
@@ -287,7 +321,6 @@ h6,
     background: url("../images/service-bg.png") no-repeat center center;
     background-size: cover;
     background-position: center;
-    filter: grayscale(1);
 }
 
 .service__section::before {
@@ -327,3 +360,15 @@ h6,
 }
 
 /* service item */
+
+/* Keyframes */
+@keyframes slideInLeft {
+    0% {
+        opacity: 0;
+        transform: translateX(-20%);
+    }
+    100% {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}

@@ -1,6 +1,7 @@
 // global js file
 
 console.log("%GREEN & OLIVEc", "color: blue; font-size: 20px");
+AOS.init();
 
 function loadComponent(id, file) {
     fetch(file)

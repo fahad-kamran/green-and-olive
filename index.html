@@ -33,6 +33,9 @@
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.0/css/all.min.css"
         integrity="sha512-DxV+EoADOkOygM4IR9yXP8Sb2qwgidEmeqAEmDKIOfPRQZOWbXCzLC6vjbZyy0vPisbH2SyW27+ddLVCN+OMzQ=="
         crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+    <!-- AOS CSS -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
 </head>
 
 <body>
@@ -46,7 +49,8 @@
                 </div>
                 <div class="carousel-inner">
                     <div class="carousel-item active">
-                        <div class="d-block w-100 bg__image">
+                        <div class="w-100 bg__image">
+                            <div data-aos="fade-right" class="img__section__left"></div>
                             <div class="img__section bg__1"></div>
                             <div class="container-xxl py-5">
                                 <div class="col-md-8 col-lg-6 col-xl-5 py-5">
@@ -86,29 +90,31 @@
             <div class="container-xxl">
                 <!-- fs-4  text-center fw-semibold -->
                 <p class="text-uppercase fs-6 text-black fw-semibold mb-2">We specialise in the following</p>
-                <div class="left__primary__border ps-2">
-                    <h2 class="fs-1 text_primary fw-bold mb-4">Business Legal Services</h2>
+                <div style="max-width: 1000px;"
+                    class="left__primary__border ps-2 d-flex align-items-end justify-content-between mb-4">
+                    <h2 class="fs-1 text_primary">Business Legal Services</h2>
+                    <h4 class="fs-5 text_primary">Personal Services</h4>
                 </div>
                 <div class="row" style="max-width: 760px;">
                     <!-- Left Column -->
                     <div class="col-md-6">
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/BusinessDebtRecovery.png" alt="Business Debt Recovery">
                             <span>Business Debt Recovery</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/CommercialContracts.png" alt="Commercial Contracts">
                             <span>Commercial Contracts</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/BusinessRestructuring.png" alt="Business Restructuring">
                             <span>Business Restructuring</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/Insolvency.png" alt="Insolvency">
                             <span>Insolvency</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/CommercialProperty.png" alt="Commercial Property">
                             <span>Commercial Property</span>
                         </a>
@@ -116,24 +122,24 @@
 
                     <!-- Right Column -->
                     <div class="col-md-6">
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/CommercialDisputeResulation.png"
                                 alt="Commercial Dispute Resolution">
                             <span>Commercial Dispute Resolution</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/BusinessImmigration.png" alt="Business Immigration">
                             <span>Business Immigration</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/FranchiseAgreements.png" alt="Franchise Agreements">
                             <span>Franchise Agreements</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/CommercialLeases.png" alt="Commercial Leases">
                             <span>Commercial Leases</span>
                         </a>
-                        <a href="#" class="service-item">
+                        <a href="#" class="service-item" data-aos="fade-up">
                             <img src="./assets/images/services/NewBuildProjects.png" alt="New Build Projects">
                             <span>New Build Projects</span>
                         </a>
@@ -398,6 +404,8 @@
         </section>
     </main>
     <footer id="footer"></footer>
+    <!-- AOS JS -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
     <!-- jquery js -->
     <script src="./assets/vendor/jquery/js/jquery-3.6.4.min.js"></script>
     <!-- owl-carousel js -->
