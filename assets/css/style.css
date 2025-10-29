@@ -1,0 +1,329 @@
+/* You can add global styles to this file, and also import other style files */
+@import url('https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400;1,700;1,900&family=Nunito+Sans:ital,wght@0,400;0,600;1,400;1,600&display=swap');
+
+:root {
+    /* **********COLORS********** */
+    --primary-color: #105524;
+    --primary_dark-color: #193719;
+    --secondary-color: #6c757d;
+    --info-color: #0dcaf0;
+    --dark-color: #4f4f4f;
+    --white-color: #ffffff;
+    /* **********COLORS********** */
+
+    /* **********FONTS********** */
+    --font-primary: 'Lato', sans-serif;
+    --font-secondary: 'Nunito Sans', sans-serif;
+    /* **********FONTS********** */
+
+    --transition-anim: .3s all ease-in-out;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    color: var(--dark-color);
+    font-family: var(--font-secondary);
+}
+
+h1,
+h2,
+h3,
+h4,
+h5,
+h6,
+.h1,
+.h2,
+.h3,
+.h4,
+.h5,
+.h6 {
+    font-family: var(--font-primary);
+}
+
+.bg_primary {
+    background-color: var(--primary-color);
+}
+
+.text_primary {
+    color: var(--primary-color);
+}
+
+.bg_dark_primary {
+    background-color: var(--primary_dark-color);
+}
+
+.text_dark_primary {
+    color: var(--primary_dark-color);
+}
+
+.bg_secondary {
+    background-color: var(--secondary-color);
+}
+
+.text_secondary {
+    color: var(--secondary-color);
+}
+
+.bg_info {
+    background-color: var(--info-color);
+}
+
+.text_info {
+    color: var(--info-color);
+}
+
+/* hero section */
+.bg__image {
+    position: relative;
+}
+
+.bg__image .img__section {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+.bg__image .img__section.bg__1 {
+    background-image: url("../images/hero.png");
+}
+
+/* hero section */
+
+.our__key__people .profile-circle {
+    width: 180px;
+    height: 180px;
+    border: 4px solid #dcdcdc;
+    border-radius: 50%;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+    background-color: #fff;
+    margin-bottom: 12px;
+}
+
+.our__key__people .profile-circle img {
+    width: 80%;
+    object-fit: cover;
+    object-position: center bottom;
+}
+
+.btn__ {
+    padding: 6px 28px;
+    text-decoration: none;
+    border: none;
+    outline: none;
+    border-radius: 0.25rem;
+}
+
+.btn__primary {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+.btn__outlined__primary {
+    border: 1px solid var(--primary-color);
+    background-color: var(--white-color);
+    color: var(--primary-color);
+}
+
+.btn__outlined__primary:hover {
+    background-color: var(--primary-color);
+    color: var(--white-color);
+}
+
+/* Navigation arrows */
+.owl-nav {
+    text-align: center;
+    margin-top: 10px;
+}
+
+.owl-nav button {
+    background: #006838 !important;
+    /* your brand green */
+    color: #fff !important;
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    margin: 0 5px;
+    border: none;
+    transition: background 0.3s ease;
+}
+
+.owl-nav button:hover {
+    background: #004f29 !important;
+}
+
+.owl-nav i {
+    font-size: 16px;
+    line-height: 40px;
+}
+
+/* Dots styling */
+.owl-dots {
+    text-align: center;
+    margin-top: 15px;
+}
+
+.owl-dot {
+    width: 10px;
+    height: 10px;
+    background: #ccc !important;
+    border-radius: 50%;
+    display: inline-block;
+    margin: 0 4px;
+    transition: background 0.3s ease;
+}
+
+.owl-dot.active {
+    background: #006838 !important;
+}
+
+/* form && form-control */
+.form-control {
+    padding: .8rem;
+    border-radius: 0;
+}
+
+.form-control:focus {
+    box-shadow: none;
+    border-color: var(--primary-color);
+}
+
+/* form && form-control */
+
+
+/* accordion */
+.accordion-item {
+    border: none;
+    border-bottom: 1px solid #d4d4d4;
+}
+
+.accordion-button {
+    border-radius: 0;
+    border: none;
+    background: none;
+    color: black;
+    font-size: 1.2rem;
+    font-weight: 500;
+}
+
+.accordion-button:not(.collapsed) {
+    color: black;
+    background: none;
+    border: none;
+
+}
+
+.accordion-button:focus {
+    box-shadow: none;
+}
+
+/* Remove bootstrap's default chevron */
+.accordion-button::after {
+    background-image: none !important;
+    content: "\002B";
+    color: var(--primary-color);
+    /* + */
+    font-size: 2rem;
+    font-weight: 500;
+    line-height: 1rem;
+    /* vertical centering fix */
+    vertical-align: middle;
+    /* extra centering */
+    margin-top: 2px;
+    /* optional tweak */
+    transition: transform 0.2s ease-in-out;
+}
+
+/* When accordion is open */
+.accordion-button:not(.collapsed)::after {
+    content: "\2716";
+    /* ✖ cross symbol */
+    color: var(--white-color);
+    background-color: var(--primary-color);
+    border-radius: 50%;
+    width: 22px;
+    height: 22px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 12px;
+    margin-left: auto;
+    transform: rotate(0deg);
+    transition: all 0.3s ease;
+}
+
+/* accordion */
+
+.subscribe__for__updates {
+    position: relative;
+}
+
+.subscribe__for__updates::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background-image: url("../images/200606.png");
+    background-size: cover;
+    background-position: center;
+    z-index: -1;
+}
+
+
+/* service item */
+.service__section {
+    position: relative;
+    z-index: 1;
+    opacity: 1;
+    background: url("/assets/images/service-bg.png") no-repeat center center;
+    background-size: cover;
+    background-position: center;
+    filter: grayscale(1);
+}
+
+.service__section::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    z-index: -1;
+    background: linear-gradient(45deg, #eef4f8 0%, transparent 100%);
+    /* filter: drop-shadow(2px 4px 6px black); */
+}
+
+.left__primary__border {
+    border-left: 4px solid var(--primary-color);
+}
+
+.service-item {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 10px 15px;
+    border-bottom: 1px solid var(--primary-color);
+    transition: all 0.3s ease;
+    color: #0b0b0b;
+    font-weight: 500;
+    font-size: 18px;
+    text-decoration: none;
+}
+
+.service-item:hover,
+.service-item.active {
+    background-color: #143614;
+    color: #fff;
+}
+
+.service-item img {
+    max-width: 44px;
+}
+
+/* service item */
